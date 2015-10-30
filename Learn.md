@@ -5,5 +5,6 @@ Helpful tutorials and documentation about the technologies used:
 
 # Database (CouchDB / PouchDB)
 * [PouchDB API](http://pouchdb.com/api.html#overview)
+* [CouchDB Best Practices](http://docs.ehealthafrica.org/couchdb-best-practices/)
 * [CouchDB with Apache as Reverse Proxy](https://wiki.apache.org/couchdb/Apache_As_a_Reverse_Proxy)
 * [How to implement document versioning](http://blog.couchbase.com/how-implement-document-versioning-couchbase)
