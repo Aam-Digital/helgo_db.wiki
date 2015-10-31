@@ -1,5 +1,8 @@
 Helpful tutorials and documentation about the technologies used:
 
+# Debugging
+* [Firebug](https://getfirebug.com/) or [Chrome/Firefox Dev Tools](https://developer.chrome.com/devtools/docs/console)
+
 # AngularJS
 * [Basic, interactive AngularJS Tutorial (codecademy)](https://www.codecademy.com/learn/learn-angularjs)
 
