@@ -12,3 +12,4 @@ As for now, we are following the [GitHub Flow](https://guides.github.com/introdu
 ## Tips for development
 * Reference the issue or pull request you are working on in your commits (at least for non-trivial commits).
 * If you have a lot of trivial commits in your working feature branch (such as fixed typos, fixed codestyle warnings, ...) you may squash some commits for better readability of the git history. This can be done with a git rebase on your feature branch (please **never** rebase the master branch). Further information can be found in the [Git Book](https://git-scm.com/book/en/v2/Git-Tools-Rewriting-History).
+* The [Angular Style Guide](https://github.com/johnpapa/angular-styleguide) provides helpful principles for AngularJS development.
